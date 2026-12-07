@@ -18,7 +18,7 @@
     "lodash.isfunction": "^3.0.9",
     "lodash.isplainobject": "^4.0.6",
     "lodash.isundefined": "^3.0.1",
-    "lodash.omit": "^4.5.0",
+    "lodash.omit": "^4.18.0",
     "lodash.set": "^4.3.2",
     "next": "15.5.24",
     "react": "18.2.0",
